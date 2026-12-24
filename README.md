@@ -65,43 +65,16 @@ Versões recentes de Chrome, Opera e Brave (baseados em Chromium) exigem que voc
 
 ---
 
-### 3. Instale o script
+### 3. Instale o script (método manual)
 
-#### ⚠️ Por que o link "clique para instalar" pode não funcionar
-
-Links diretos para arquivos `.user.js` no GitHub (Raw) **não abrem a tela de instalação automaticamente** em muitos casos, porque:
-
-- O navegador pode exibir o código como texto em vez de entregar ao Tampermonkey.
-- O Tampermonkey só intercepta a URL se a extensão tiver permissão e o link terminar em `.user.js`.
-- Redirecionamentos ou cache podem impedir a detecção.
-
-Por isso, use uma das opções abaixo — todas funcionam.
-
-#### ✅ Opção A — Instalação via URL Raw (manual)
-
-1. Copie a URL Raw do arquivo no seu repositório:
-   ```
-   https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPO/main/spankbang-cleaner.user.js
-   ```
-2. Abra o painel do Tampermonkey → **Utilities** → **Import from URL** (ou "Install from URL").
-3. Cole a URL Raw e clique em **Install**.
-4. Confirme a instalação.
-
-> Se o Tampermonkey não tiver a opção "Import from URL", use a Opção B.
-
-#### ✅ Opção B — Instalação manual (sempre funciona)
-
-1. Abra o arquivo `spankbang-cleaner.user.js` no GitHub e clique em **Raw**.
-2. Selecione todo o código (`Ctrl + A`) e copie (`Ctrl + C`).
-3. Clique no ícone do Tampermonkey → **Create a new script...**
-4. Apague todo o conteúdo padrão do editor.
-5. Cole o código copiado.
-6. Salve com `Ctrl + S`.
-7. Recarregue a página do site.
-
-#### ✅ Opção C — Instalação via link (quando funciona)
-
-Alguns navegadores/Tampermonkey abrem a tela de instalação se você acessar a URL Raw diretamente. Se funcionar, clique em **Install** na tela que aparecer. Se abrir o código como texto, use a Opção B.
+1. Neste repositório, abra o arquivo **`spankbang-cleaner.user.js`**.
+2. Clique no botão **Raw** (canto superior direito do arquivo) para ver o código puro.
+3. Selecione todo o código (`Ctrl + A`) e copie (`Ctrl + C`).
+4. Clique no ícone do **Tampermonkey** no seu navegador e escolha **Create a new script...** (Criar um novo script).
+5. Apague todo o conteúdo padrão que aparece no editor.
+6. Cole o código copiado (`Ctrl + V`).
+7. Salve com `Ctrl + S`.
+8. Recarregue a página do site.
 
 ---
 
@@ -118,7 +91,6 @@ Alguns navegadores/Tampermonkey abrem a tela de instalação se você acessar a 
 
 | Problema | Causa provável | Solução |
 |---|---|---|
-| Link de instalação abre o código como texto | Tampermonkey não interceptou a URL | Use a Opção B (instalação manual) |
 | "Tampermonkey has no access to this page" | Permissão bloqueada | Ative **Allow User Scripts** e **Site access → On all sites** |
 | Script não aparece no painel | Extensão sem permissão | Revise `chrome://extensions`, `opera://extensions` ou `brave://extensions` |
 | Página lenta ao carregar | `MutationObserver` muito agressivo | Use a versão otimizada com debounce |
